@@ -1,51 +1,69 @@
-# Food Delivery Webpage
-Food Delivery Webpage - Frontend Project
+# Project – AI Workspace Landing Page
 
-## Project Overview
-This project is a food delivery website created using HTML and CSS. It provides a simple and user-friendly interface for exploring food delivery services.
+A modern and responsive hero landing page built using **HTML and Tailwind CSS**. The design represents an AI-powered workspace where users can manage tasks, track project status, and collaborate with their team.
 
-## Features
-- Navigation menu for easy browsing.
-- Hero section introducing the food delivery service.
-- Food gallery with multiple food images.
-- Cities section showcasing service locations.
-- Customer testimonials.
-- Subscription plans.
-- Contact form.
-- Responsive layout, depending on the CSS styles implemented.
+## 🚀 Features
 
-## Technologies Used
+- Modern navigation bar
+- Attractive hero section
+- Gradient background
+- Call-to-action buttons
+- Dashboard preview section
+- Floating task card
+- Project status card
+- Team activity card
+- Chat icon
+- Hover effects and shadows
+
+## 🛠️ Technologies Used
+
 - HTML5
-- CSS3
+- Tailwind CSS
+- Font Awesome Icons
 
-## Project Structure
-The main website files are organized inside the `food project` folder.
+## 📁 Project Structure
 
-- `index.html` — Main webpage.
-- `resources/css/style.css` — Main stylesheet.
-- `resources/img/` — Website images.
-- `vendors/css/normalize.css` — CSS normalization stylesheet.
+```text
+Project/
+│
+├── index.html
+├── input.css
+├── output.css
+├── images/
+│   ├── heroimg.avif
+│   ├── customer1.jpg
+│   ├── customer2.jpg
+│   └── customer3.jpg
+│
+└── README.md
+```
+## 📁 Project Files
+index.html: 
+input.css:
+output.css:
+## 💻 Getting Started
 
-## Project Files
-  html: https://github.com/Yuvresh-Gavale/Food-Delivery-Webpage/blob/main/food%20project/index.html
-  <br>
-  resources: https://github.com/Yuvresh-Gavale/Food-Delivery-Webpage/tree/main/food%20project/resources
-  <br>
-  vendors: https://github.com/Yuvresh-Gavale/Food-Delivery-Webpage/tree/main/food%20project/vendors/css
-  <br>
-  images: https://github.com/Yuvresh-Gavale/Food-Delivery-Webpage/tree/main/food%20project/resources/img
-  <br>
-  git clone: https://github.com/Yuvresh-Gavale/Food-Delivery-Webpage
-  <br>
-  link: https://omnifood-food-delivery-webpage.netlify.app/
-  
+1. Clone this repository:
 
-## How to Run
-1. Download or clone this repository.
-2. Open the `food project` folder.
-3. Open `index.html` in a web browser.
-4. Make sure the image and CSS paths remain unchanged.
+   `git clone YOUR_REPOSITORY_LINK`
 
-## Responsive Breakpoints
-Check the media queries in `resources/css/style.css` to identify the breakpoints used for mobile, tablet, and desktop layouts.
+2. Open the project folder.
+
+3. Open `index.html` in your browser.
+
+## 🎯 Learning Outcomes
+
+- Practiced Tailwind CSS utility classes.
+- Learned Flexbox positioning.
+- Worked with spacing, shadows, and gradients.
+- Practiced creating floating UI cards.
+- Improved HTML page structure.
+
+## 👨‍💻 Author
+
+Created as a frontend development learning project.
+
+---
+
+⭐ If you like this project, consider giving it a star!
 
